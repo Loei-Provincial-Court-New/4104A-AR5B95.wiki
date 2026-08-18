@@ -61,3 +61,4 @@ Subsystems
 
 
 See [home page of the repository](https://admin.pci-ids.ucw.cz/) for more information.
+https://github.com/pea-information-center/#com.opera.browser.beta
